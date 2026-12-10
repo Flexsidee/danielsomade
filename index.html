@@ -89,6 +89,7 @@
     <li><a href="#about">About</a></li>
     <li><a href="#comrades">Comrades</a></li>
     <li><a href="#services">Services</a></li>
+    <li><a href="#viral">Viral</a></li>
     <li><a href="#reviews">Reviews</a></li>
     <li><a href="#answers">FAQ</a></li>
     <li><a href="#contact" class="btn primary">Work with me</a></li>
@@ -476,7 +477,93 @@
 </section>
 
 <style>
-  .cards3{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .viral-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .vp{padding:28px;display:flex;flex-direction:column;gap:6px;transition:.3s}
+  .vp:hover{border-color:#3a3a42;transform:translateY(-4px)}
+  .vp-top{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+  .vp-tag{font-size:12px;font-weight:600;color:var(--soft);background:var(--card-2);border:1px solid var(--line);padding:4px 10px;border-radius:999px}
+  .vp-date{margin-left:auto;font-size:12px;color:var(--muted)}
+  .vp-num{font-family:var(--head);font-weight:700;font-size:56px;letter-spacing:-.04em;line-height:1;color:var(--accent)}
+  .vp-lbl{color:var(--muted);font-size:13px;margin-top:-2px}
+  .vp h3{font-family:var(--head);font-weight:600;font-size:21px;letter-spacing:-.01em;margin-top:14px}
+  .vp p{color:var(--muted);font-size:15px;flex:1}
+  .vp-stats{font-size:13px;color:var(--soft);padding-top:12px;margin-top:8px;border-top:1px solid var(--line)}
+  .vp-links{display:flex;gap:16px;flex-wrap:wrap;margin-top:8px}
+  .vp-links a{font-weight:600;font-size:14px;color:var(--ink);text-decoration:none}
+  .vp-links a:hover{color:var(--accent)}
+  @media (max-width:980px){.viral-grid{grid-template-columns:1fr 1fr}}
+  @media (max-width:620px){.viral-grid{grid-template-columns:1fr}}
+</style>
+<section id="viral" style="padding-top:0">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow"><i></i>Viral posts</div>
+      <h2>The ones that took off</h2>
+      <p class="sub">My most-watched videos, most of them told through places people already know.</p>
+    </div>
+    <div class="viral-grid">
+      <article class="vp card reveal">
+        <div class="vp-top"><span class="vp-tag">TikTok</span><span class="vp-tag">Instagram</span><span class="vp-date">Aug 2026</span></div>
+        <b class="vp-num">534K</b><small class="vp-lbl">views</small>
+        <h3>Ikorodu Garage to National Theatre</h3>
+        <p>A long run across Lagos, from Ikorodu Garage to the National Theatre in Surulere, explained by places everyone knows.</p>
+        <div class="vp-stats">513K TikTok + 20K Instagram views · 102K likes</div>
+        <div class="vp-links"><a href="https://www.tiktok.com/@danielsomade/video/7671680350531144980" target="_blank" rel="noopener">TikTok ↗</a><a href="https://www.instagram.com/reel/DbyLLemNghP/" target="_blank" rel="noopener">Instagram ↗</a></div>
+      </article>
+      <article class="vp card reveal">
+        <div class="vp-top"><span class="vp-tag">TikTok</span><span class="vp-tag">Instagram</span><span class="vp-date">Nov 2026</span></div>
+        <b class="vp-num">470K</b><small class="vp-lbl">views</small>
+        <h3>Lagos to Cotonou by bike</h3>
+        <p>An inter-country ride from Ebute Metta, Lagos to the Amazon Monument in Cotonou, Benin Republic.</p>
+        <div class="vp-stats">259K TikTok + 212K Instagram views · 68K likes</div>
+        <div class="vp-links"><a href="https://www.tiktok.com/@danielsomade/video/7705853382187027718" target="_blank" rel="noopener">TikTok ↗</a><a href="https://www.instagram.com/reel/DffQLX5tWT9/" target="_blank" rel="noopener">Instagram ↗</a></div>
+      </article>
+      <article class="vp card reveal">
+        <div class="vp-top"><span class="vp-tag">Instagram</span><span class="vp-tag">Collab with Pk Alio</span><span class="vp-date">Jan 2026</span></div>
+        <b class="vp-num">466K</b><small class="vp-lbl">views</small>
+        <h3>A meet-up long overdue: Island x Mainland run</h3>
+        <p>Island met Mainland when Pk Alio and I finally linked up for a night run, posted as an Instagram collab.</p>
+        <div class="vp-stats">48.7K likes · 3K comments · 7.2K shares</div>
+        <div class="vp-links"><a href="https://www.instagram.com/reel/DTnwBlMDU8j/" target="_blank" rel="noopener">Watch on Instagram ↗</a></div>
+      </article>
+      <article class="vp card reveal">
+        <div class="vp-top"><span class="vp-tag">TikTok</span><span class="vp-tag">Instagram</span><span class="vp-date">Sep 2026</span></div>
+        <b class="vp-num">374K</b><small class="vp-lbl">views</small>
+        <h3>Ikate, Lekki to Ikorodu, 50 km</h3>
+        <p>From Ikate, Lekki to Itamaga, Ikorodu: my longest training run before the 66 km Independence Dusk till Dawn ultra.</p>
+        <div class="vp-stats">202K TikTok + 172K Instagram views · 35.5K likes</div>
+        <div class="vp-links"><a href="https://www.tiktok.com/@danielsomade/video/7682083192664329493" target="_blank" rel="noopener">TikTok ↗</a><a href="https://www.instagram.com/reel/Dc6VgDwt8U2/" target="_blank" rel="noopener">Instagram ↗</a></div>
+      </article>
+      <article class="vp card reveal">
+        <div class="vp-top"><span class="vp-tag">Instagram</span><span class="vp-tag">Collab with Eniksnuel</span><span class="vp-date">Jan 2026</span></div>
+        <b class="vp-num">247K</b><small class="vp-lbl">views</small>
+        <h3>We ran the length of Third Mainland Bridge</h3>
+        <p>10 km across Lagos's Third Mainland Bridge with Eniksnuel, filmed from above.</p>
+        <div class="vp-stats">18.3K likes · 376 comments · 1.1K shares</div>
+        <div class="vp-links"><a href="https://www.instagram.com/eniksnuel/" target="_blank" rel="noopener">Watch on Instagram ↗</a></div>
+      </article>
+      <article class="vp card reveal">
+        <div class="vp-top"><span class="vp-tag">TikTok</span><span class="vp-tag">Instagram</span><span class="vp-tag">With Shaibu</span><span class="vp-date">Sep 2026</span></div>
+        <b class="vp-num">166K</b><small class="vp-lbl">views</small>
+        <h3>Wli Waterfall to Mount Afadja</h3>
+        <p>We ran from Wli Waterfalls and spontaneously climbed Mount Afadjato, the highest point in Ghana.</p>
+        <div class="vp-stats">133K TikTok + 32K Instagram views · 19.8K likes</div>
+        <div class="vp-links"><a href="https://www.tiktok.com/@danielsomade/video/7686189330678762772" target="_blank" rel="noopener">TikTok ↗</a><a href="https://www.instagram.com/reel/DdW0EQVtwCe/" target="_blank" rel="noopener">Instagram ↗</a></div>
+      </article>
+      <article class="vp card reveal">
+        <div class="vp-top"><span class="vp-tag">TikTok</span><span class="vp-tag">Instagram</span><span class="vp-date">Oct 2026</span></div>
+        <b class="vp-num">117K</b><small class="vp-lbl">views</small>
+        <h3>23.4 km for a polio-free world</h3>
+        <p>A World Polio Day run from Ikorodu Garage to the Rotary Centre in Ikeja GRA with Rotaract District 9111, to raise awareness about vaccination.</p>
+        <div class="vp-stats">103K TikTok + 14K Instagram views · 20K likes</div>
+        <div class="vp-links"><a href="https://www.tiktok.com/@danielsomade/video/7700288850370776321" target="_blank" rel="noopener">TikTok ↗</a><a href="https://www.instagram.com/reel/De4qtpsR07a/" target="_blank" rel="noopener">Instagram ↗</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+  .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:start}
   .cards3 .card{padding:28px}
   .cards3 h4{font-size:13px;color:var(--accent);font-weight:600;margin-bottom:12px}
   .cards3 ul{list-style:none}
@@ -524,24 +611,15 @@
           <li>TracPhone V3, V7 &amp; V11-HTS Technician<small>KVH Industries · 2021</small></li>
         </ul>
       </div>
-      <div class="card reveal">
-        <h4>What I bring</h4>
-        <ul>
-          <li>Engineering leadership<small>I lead 15 engineers across frontend, backend, UI/UX, DevOps and hardware</small></li>
-          <li>Product &amp; project delivery<small>I take products from idea to launch; PMP-trained and studying for a Master in Project Management</small></li>
-          <li>Hands-on engineering<small>I still build: React, Next.js, TypeScript, Flutter and Python, web and mobile</small></li>
-          <li>Audience &amp; storytelling<small>Over a million monthly views and 17 brand collaborations from my own content</small></li>
-          <li>Community building<small>Founder of Coastline Striders and pioneer GDSC lead at Caleb University</small></li>
-          <li>Languages<small>English (full professional), Yoruba (native)</small></li>
-        </ul>
-      </div>
     </div>
 
   </div>
 </section>
 
 <style>
-  .comm-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:16px}
+  .comm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .comm-grid .mini{display:flex;flex-direction:column}
+  .comm-grid .mini p{flex:1}
   .feature{background:var(--accent);color:#fff;border-radius:var(--r);padding:36px;display:flex;flex-direction:column;justify-content:flex-end;min-height:340px}
   .feature .label{font-size:13px;font-weight:600;opacity:.85}
   .feature h3{font-family:var(--head);font-weight:700;font-size:clamp(40px,5vw,56px);letter-spacing:-.03em;line-height:.95;margin:8px 0 14px}
@@ -572,24 +650,22 @@
       <h2>Bringing people together</h2>
     </div>
     <div class="comm-grid">
-      <div class="feature reveal">
+      <div class="mini reveal">
         <div class="label">Founder &amp; Captain</div>
-        <h3>Coastline<br>Striders</h3>
+        <h3>Coastline Striders</h3>
         <p>A running community in Ikorodu, Lagos, that trains together several times a week. It's open to everyone, from first-timers to marathoners.</p>
-        <a href="https://www.instagram.com/coastlinestriders" target="_blank" rel="noopener">@coastlinestriders →</a>
+        <a class="mini-link" href="https://www.instagram.com/coastlinestriders" target="_blank" rel="noopener">@coastlinestriders →</a>
       </div>
-      <div class="stack">
-        <div class="mini reveal">
-          <div class="label">Student leadership</div>
-          <h3>GDSC &amp; NACOS</h3>
-          <p>Pioneer Lead of Google Developer Student Clubs at Caleb University (2023–24). Vice President, later Acting President, of NACOS at Caleb, and Vice President of NACOS at Gateway Polytechnic. Led teams to 6 awards in inter-university competitions.</p>
-        </div>
-        <div class="mini reveal">
-          <div class="label">In the works</div>
-          <h3>Race Calendar</h3>
-          <p>A directory of endurance races across Nigeria that I'm still building. For now, I share upcoming races on my WhatsApp channel, followed by 666 runners.</p>
-          <a class="mini-link" href="https://whatsapp.com/channel/0029VbAvvIYK5cDMWnVT3V3k" target="_blank" rel="noopener">Join the WhatsApp channel →</a>
-        </div>
+      <div class="mini reveal">
+        <div class="label">Student leadership</div>
+        <h3>GDSC &amp; NACOS</h3>
+        <p>Pioneer Lead of Google Developer Student Clubs at Caleb University (2023–24). Vice President, later Acting President, of NACOS at Caleb, and Vice President of NACOS at Gateway Polytechnic. Led teams to 6 awards in inter-university competitions.</p>
+      </div>
+      <div class="mini reveal">
+        <div class="label">In the works</div>
+        <h3>Race Calendar</h3>
+        <p>A directory of endurance races across Nigeria that I'm still building. For now, I share upcoming races on my WhatsApp channel, followed by 666 runners.</p>
+        <a class="mini-link" href="https://whatsapp.com/channel/0029VbAvvIYK5cDMWnVT3V3k" target="_blank" rel="noopener">Join the WhatsApp channel →</a>
       </div>
     </div>
 
