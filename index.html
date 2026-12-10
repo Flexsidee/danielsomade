@@ -124,7 +124,7 @@
     <div class="reveal">
       <div class="eyebrow"><i></i>Runner + Cyclist + Team Lead + Student + Creator</div>
       <h1>Daniel<br><span>Somade</span></h1>
-      <p class="lede">I'm a runner and cyclist from Lagos. By day I lead a team of 15 engineers, in the evenings I study project management, and at dawn I captain a running community. my videos get over a million views every month, and right now I'm training for the 100th Comrades Marathon.</p>
+      <p class="lede">Runner and cyclist from Lagos. I lead a team of 15 engineers, study project management, and I'm training for the 100th Comrades Marathon.</p>
       <div class="btns">
         <a href="#contact" class="btn primary">Work with me →</a>
         <a href="#comrades" class="btn">Road to Comrades</a>
@@ -804,6 +804,27 @@
   </div>
 </footer>
 
+<style>
+  /* Hover effects */
+  .card,.mini,.int,.hobbies,.pillar,.cd,.cta-box,.faq details,.brand,.about-photo,.portrait{transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease,background-color .3s ease}
+  .card:hover,.mini:hover,.int:hover,.hobbies:hover,.pillar:hover,.cd:hover,.faq details:hover{transform:translateY(-4px);border-color:rgba(255,90,31,.45);box-shadow:0 14px 34px rgba(0,0,0,.45),0 0 0 1px rgba(255,90,31,.12)}
+  .cta-box:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,.5)}
+  .brand:hover{transform:translateY(-3px);border-color:var(--accent)}
+  .brand:hover em{color:var(--ink)}
+  .about-photo:hover,.portrait:hover{transform:translateY(-4px);box-shadow:0 20px 50px rgba(0,0,0,.55)}
+  .about-photo img{transition:transform .6s ease}.about-photo:hover img{transform:scale(1.04)}
+  .hobbies li,.svc li,.vp-tag,.eyebrow{transition:background-color .25s ease,border-color .25s ease,color .25s ease}
+  .hobbies li:hover,.svc li:hover{background:rgba(255,90,31,.14);border-color:var(--accent);color:var(--ink)}
+  .step .n,.quote .av{transition:background-color .3s ease,color .3s ease,transform .3s ease}
+  .step:hover .n,.quote:hover .av{background:var(--accent);color:#fff;transform:scale(1.08)}
+  .stat b{transition:color .3s ease}.stat:hover b{color:var(--accent)}.stat:hover b span{color:var(--ink)}
+  .milestones li{transition:transform .25s ease}.milestones li:hover{transform:translateX(6px)}
+  .job{transition:background-color .3s ease,padding .3s ease}.job:hover{background:rgba(255,255,255,.025)}
+  .mini-link,.vp-links a,.li-link,.reach a,.faq a,footer a{transition:color .2s ease}
+  .mini-link:hover,.li-link:hover,.reach a:hover,.faq a:hover,footer a:hover{color:var(--accent)}
+  .socials a:hover{transform:translateY(-3px)}.socials a{transition:background-color .25s ease,border-color .25s ease,transform .25s ease}
+  @media (hover:none){.card:hover,.mini:hover,.int:hover,.hobbies:hover,.pillar:hover,.cd:hover,.faq details:hover,.cta-box:hover,.about-photo:hover,.portrait:hover,.brand:hover{transform:none;box-shadow:none}}
+</style>
 <a href="#top" class="to-top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
 <style>
   .to-top{position:fixed;right:24px;bottom:24px;z-index:60;width:52px;height:52px;border-radius:50%;background:var(--accent);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.45);opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .3s ease,transform .3s ease}
