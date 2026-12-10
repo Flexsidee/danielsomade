@@ -90,6 +90,7 @@
     <li><a href="#comrades">Comrades</a></li>
     <li><a href="#services">Services</a></li>
     <li><a href="#viral">Viral</a></li>
+    <li><a href="#gallery">Gallery</a></li>
     <li><a href="#reviews">Reviews</a></li>
     <li><a href="#answers">FAQ</a></li>
     <li><a href="#contact" class="btn primary">Work with me</a></li>
@@ -503,6 +504,14 @@
     </div>
     <div class="viral-grid">
       <article class="vp card reveal">
+        <div class="vp-top"><span class="vp-tag">TikTok</span><span class="vp-tag">Instagram</span><span class="vp-tag">X</span><span class="vp-date">Sep 2026</span></div>
+        <b class="vp-num">571K</b><small class="vp-lbl">views</small>
+        <h3>Ikate, Lekki to Ikorodu, 50 km</h3>
+        <p>From Ikate, Lekki to Itamaga, Ikorodu: my longest training run before the 66 km Independence Dusk till Dawn ultra.</p>
+        <div class="vp-stats">202K TikTok + 172K Instagram + 197K X views · 38.3K likes</div>
+        <div class="vp-links"><a href="https://www.tiktok.com/@danielsomade/video/7682083192664329493" target="_blank" rel="noopener">TikTok ↗</a><a href="https://www.instagram.com/reel/Dc6VgDwt8U2/" target="_blank" rel="noopener">Instagram ↗</a><a href="https://x.com/danielsomade/status/2096269356011282858" target="_blank" rel="noopener">X ↗</a></div>
+      </article>
+      <article class="vp card reveal">
         <div class="vp-top"><span class="vp-tag">TikTok</span><span class="vp-tag">Instagram</span><span class="vp-date">Aug 2026</span></div>
         <b class="vp-num">534K</b><small class="vp-lbl">views</small>
         <h3>Ikorodu Garage to National Theatre</h3>
@@ -525,14 +534,6 @@
         <p>Island met Mainland when Pk Alio and I finally linked up for a night run, posted as an Instagram collab.</p>
         <div class="vp-stats">48.7K likes · 3K comments · 7.2K shares</div>
         <div class="vp-links"><a href="https://www.instagram.com/reel/DTnwBlMDU8j/" target="_blank" rel="noopener">Watch on Instagram ↗</a></div>
-      </article>
-      <article class="vp card reveal">
-        <div class="vp-top"><span class="vp-tag">TikTok</span><span class="vp-tag">Instagram</span><span class="vp-date">Sep 2026</span></div>
-        <b class="vp-num">374K</b><small class="vp-lbl">views</small>
-        <h3>Ikate, Lekki to Ikorodu, 50 km</h3>
-        <p>From Ikate, Lekki to Itamaga, Ikorodu: my longest training run before the 66 km Independence Dusk till Dawn ultra.</p>
-        <div class="vp-stats">202K TikTok + 172K Instagram views · 35.5K likes</div>
-        <div class="vp-links"><a href="https://www.tiktok.com/@danielsomade/video/7682083192664329493" target="_blank" rel="noopener">TikTok ↗</a><a href="https://www.instagram.com/reel/Dc6VgDwt8U2/" target="_blank" rel="noopener">Instagram ↗</a></div>
       </article>
       <article class="vp card reveal">
         <div class="vp-top"><span class="vp-tag">Instagram</span><span class="vp-tag">Collab with Eniksnuel</span><span class="vp-date">Jan 2026</span></div>
@@ -684,6 +685,55 @@
 </section>
 
 <style>
+  .gallery{columns:4 240px;column-gap:16px}
+  .g-item{break-inside:avoid;margin:0 0 16px;position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+  .g-item button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+  .g-item img{width:100%;height:auto;display:block;transition:transform .5s ease}
+  .g-item:hover img{transform:scale(1.04)}
+  .g-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;font-size:13px;font-weight:500;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.78));pointer-events:none}
+  .lightbox{position:fixed;inset:0;z-index:100;background:rgba(5,5,6,.92);display:none;align-items:center;justify-content:center;padding:24px;flex-direction:column;gap:14px}
+  .lightbox.open{display:flex}
+  .lightbox img{max-width:min(1000px,100%);max-height:80vh;border-radius:14px}
+  .lightbox p{color:var(--soft);font-size:15px;text-align:center}
+  .lb-btn{position:absolute;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:22px;cursor:pointer;display:grid;place-items:center}
+  .lb-close{top:20px;right:20px}.lb-prev{left:20px;top:50%}.lb-next{right:20px;top:50%}
+  @media (max-width:620px){.lb-prev,.lb-next{top:auto;bottom:20px}}
+</style>
+<section id="gallery" style="padding-top:0">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="eyebrow"><i></i>Gallery</div>
+      <h2>Moments</h2>
+      <p class="sub">Races, rides, swims, surf and the people along the way.</p>
+    </div>
+    <div class="gallery" id="galleryGrid">
+      <figure class="g-item reveal"><button type="button" data-full="images/gallery/award.jpg" aria-label="Open photo: Special Recognition from the Lagos State Sports Commission"><img src="images/gallery/award.jpg" alt="Special Recognition from the Lagos State Sports Commission" width="1000" height="705" loading="lazy"></button><figcaption>Special Recognition from the Lagos State Sports Commission</figcaption></figure>
+      <figure class="g-item reveal"><button type="button" data-full="images/gallery/tenk.jpg" aria-label="Open photo: Racing 10K with the camera rolling"><img src="images/gallery/tenk.jpg" alt="Racing 10K with the camera rolling" width="667" height="1000" loading="lazy"></button><figcaption>Racing 10K with the camera rolling</figcaption></figure>
+      <figure class="g-item reveal"><button type="button" data-full="images/gallery/surf.jpg" aria-label="Open photo: Surfing session"><img src="images/gallery/surf.jpg" alt="Surfing session" width="750" height="1000" loading="lazy"></button><figcaption>Surfing session</figcaption></figure>
+      <figure class="g-item reveal"><button type="button" data-full="images/gallery/rbs.jpg" aria-label="Open photo: Orientation day at Rome Business School"><img src="images/gallery/rbs.jpg" alt="Orientation day at Rome Business School" width="750" height="1000" loading="lazy"></button><figcaption>Orientation day at Rome Business School</figcaption></figure>
+      <figure class="g-item reveal"><button type="button" data-full="images/gallery/transition.jpg" aria-label="Open photo: Bike to run at a duathlon"><img src="images/gallery/transition.jpg" alt="Bike to run at a duathlon" width="665" height="1000" loading="lazy"></button><figcaption>Bike to run at a duathlon</figcaption></figure>
+      <figure class="g-item reveal"><button type="button" data-full="images/gallery/peak.jpg" aria-label="Open photo: On top of Ghana&#x27;s highest peak"><img src="images/gallery/peak.jpg" alt="On top of Ghana&#x27;s highest peak" width="750" height="1000" loading="lazy"></button><figcaption>On top of Ghana&#x27;s highest peak</figcaption></figure>
+      <figure class="g-item reveal"><button type="button" data-full="images/gallery/team.jpg" aria-label="Open photo: Coastline Striders at Zero to One"><img src="images/gallery/team.jpg" alt="Coastline Striders at Zero to One" width="800" height="1000" loading="lazy"></button><figcaption>Coastline Striders at Zero to One</figcaption></figure>
+      <figure class="g-item reveal"><button type="button" data-full="images/gallery/swim.jpg" aria-label="Open photo: Swim training"><img src="images/gallery/swim.jpg" alt="Swim training" width="667" height="1000" loading="lazy"></button><figcaption>Swim training</figcaption></figure>
+      <figure class="g-item reveal"><button type="button" data-full="images/gallery/planche.jpg" aria-label="Open photo: Beach strength work"><img src="images/gallery/planche.jpg" alt="Beach strength work" width="1000" height="563" loading="lazy"></button><figcaption>Beach strength work</figcaption></figure>
+      <figure class="g-item reveal"><button type="button" data-full="images/gallery/marathon.jpg" aria-label="Open photo: Access Bank Lagos City Marathon"><img src="images/gallery/marathon.jpg" alt="Access Bank Lagos City Marathon" width="437" height="1000" loading="lazy"></button><figcaption>Access Bank Lagos City Marathon</figcaption></figure>
+      <figure class="g-item reveal"><button type="button" data-full="images/gallery/aero.jpg" aria-label="Open photo: Head down on the bike, Pitstop Lagos"><img src="images/gallery/aero.jpg" alt="Head down on the bike, Pitstop Lagos" width="667" height="1000" loading="lazy"></button><figcaption>Head down on the bike, Pitstop Lagos</figcaption></figure>
+      <figure class="g-item reveal"><button type="button" data-full="images/gallery/palms.jpg" aria-label="Open photo: Easy miles under the palms"><img src="images/gallery/palms.jpg" alt="Easy miles under the palms" width="800" height="1000" loading="lazy"></button><figcaption>Easy miles under the palms</figcaption></figure>
+      <figure class="g-item reveal"><button type="button" data-full="images/gallery/medal.jpg" aria-label="Open photo: Another medal for the collection"><img src="images/gallery/medal.jpg" alt="Another medal for the collection" width="667" height="1000" loading="lazy"></button><figcaption>Another medal for the collection</figcaption></figure>
+      <figure class="g-item reveal"><button type="button" data-full="images/gallery/dash.jpg" aria-label="Open photo: Pitstop Lagos 10K Dash"><img src="images/gallery/dash.jpg" alt="Pitstop Lagos 10K Dash" width="667" height="1000" loading="lazy"></button><figcaption>Pitstop Lagos 10K Dash</figcaption></figure>
+      <figure class="g-item reveal"><button type="button" data-full="images/gallery/striders-duo.jpg" aria-label="Open photo: Coastline Striders run"><img src="images/gallery/striders-duo.jpg" alt="Coastline Striders run" width="800" height="1000" loading="lazy"></button><figcaption>Coastline Striders run</figcaption></figure>
+    </div>
+  </div>
+</section>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close">×</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous photo">‹</button>
+  <img id="lbImg" alt="">
+  <p id="lbCap"></p>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next photo">›</button>
+</div>
+
+<style>
   .faq{max-width:820px;margin:0 auto;display:grid;gap:12px}
   .faq details{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:0 26px}
   .faq summary{list-style:none;cursor:pointer;padding:22px 0;font-weight:600;font-size:17px;display:flex;justify-content:space-between;gap:16px;align-items:center}
@@ -802,6 +852,17 @@
   mb.addEventListener('click',()=>{const open=mj.hidden; mj.hidden=!open; mb.setAttribute('aria-expanded',open); mb.innerHTML=open?'Show less':'Show full experience <span>+5 roles</span>';});
 
   document.getElementById('yr').textContent = now.getFullYear();
+  const gBtns=[...document.querySelectorAll('#galleryGrid button')], lb=document.getElementById('lightbox'), lbImg=document.getElementById('lbImg'), lbCap=document.getElementById('lbCap');
+  let gi=0;
+  const openLb=i=>{gi=(i+gBtns.length)%gBtns.length;const b=gBtns[gi];lbImg.src=b.dataset.full;lbImg.alt=b.querySelector('img').alt;lbCap.textContent=b.querySelector('img').alt;lb.classList.add('open');document.body.style.overflow='hidden';};
+  const closeLb=()=>{lb.classList.remove('open');document.body.style.overflow='';};
+  gBtns.forEach((b,i)=>b.addEventListener('click',()=>openLb(i)));
+  document.getElementById('lbClose').addEventListener('click',closeLb);
+  document.getElementById('lbPrev').addEventListener('click',()=>openLb(gi-1));
+  document.getElementById('lbNext').addEventListener('click',()=>openLb(gi+1));
+  lb.addEventListener('click',e=>{if(e.target===lb)closeLb();});
+  document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')openLb(gi-1);if(e.key==='ArrowRight')openLb(gi+1);});
+
 
   const toTop = document.getElementById('toTop');
   const onScroll = () => toTop.classList.toggle('show', window.scrollY > 600);
