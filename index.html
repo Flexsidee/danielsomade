@@ -63,6 +63,8 @@
   .reveal.in{opacity:1;transform:none}
   @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
+<!-- Analytics: GoatCounter (cookieless). Sign up at goatcounter.com with the code "danielsomade". -->
+<script data-goatcounter="https://danielsomade.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 
@@ -93,7 +95,7 @@
     <li><a href="#gallery">Gallery</a></li>
     <li><a href="#reviews">Reviews</a></li>
     <li><a href="#answers">FAQ</a></li>
-    <li><a href="#contact" class="btn primary">Work with me</a></li>
+    <li><a href="#partner" class="btn primary" data-goatcounter-click="nav-partner">Partner with me</a></li>
   </ul>
 </nav>
 
@@ -126,7 +128,7 @@
       <h1>Daniel<br><span>Somade</span></h1>
       <p class="lede">An endurance athlete from Lagos, Nigeria, building communities and exploring the world through long distances. By day I lead 15+ engineers, at weekends I study project management, and at dawn I'm a captain (not of America) of Coastline Striders. Next side quest: the 100th Comrades Marathon.</p>
       <div class="btns">
-        <a href="#contact" class="btn primary">Work with me →</a>
+        <a href="#partner" class="btn primary" data-goatcounter-click="hero-partner">Partner with me →</a>
         <a href="#comrades" class="btn">Road to Comrades</a>
       </div>
       <div class="scroll-hint"><b></b>Scroll down to see my story</div>
@@ -366,12 +368,12 @@
         <div class="cta-box crowd reveal">
           <h3>Help me get to the 100th Comrades</h3>
           <p>Getting to South Africa costs a lot: race entry, flights, accommodation and fuel for months of training. If my journey has inspired you, any contribution helps me reach the start line.</p>
-          <a href="https://www.oncrowdr.com/explore/c/help-me-take-on-the-comrades-marathon-100th-edition-south-africa-2027" class="btn" target="_blank" rel="noopener">Contribute on Crowdr →</a>
+          <a href="https://www.oncrowdr.com/explore/c/help-me-take-on-the-comrades-marathon-100th-edition-south-africa-2027" class="btn" target="_blank" rel="noopener" data-goatcounter-click="donate-comrades">Contribute on Crowdr →</a>
         </div>
         <div class="cta-box sponsor reveal">
           <h3>Partner with the journey</h3>
           <p>I'm looking for brands to fuel the road to Comrades with cash, nutrition, gear or recovery. Your product goes into the content, session by session, all the way to race day.</p>
-          <a href="mailto:dansomade@gmail.com?subject=Comrades%202027%20partnership" class="btn primary">Request the media kit</a>
+          <a href="mailto:dansomade@gmail.com?subject=Comrades%202027%20partnership" class="btn primary" data-goatcounter-click="media-kit-comrades">Request the media kit</a>
         </div>
       </div>
     </div>
@@ -705,6 +707,47 @@
 </section>
 
 <style>
+  .partner .shell{background:var(--accent);color:#fff;border-radius:32px;padding:clamp(32px,6vw,72px);display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;position:relative;overflow:hidden}
+  .partner .shell::after{content:"";position:absolute;width:480px;height:480px;right:-160px;bottom:-220px;border-radius:50%;background:rgba(255,255,255,.12);pointer-events:none}
+  .partner .eyebrow{background:rgba(0,0,0,.18);border-color:rgba(255,255,255,.25);color:#fff}
+  .partner .eyebrow i{background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.25)}
+  .partner h2{color:#fff;margin-bottom:14px}
+  .partner p{font-size:18px;opacity:.95;max-width:560px}
+  .partner .btns{margin-top:28px}
+  .partner .btn.primary{background:#0A0A0B;border-color:#0A0A0B;color:#fff}
+  .partner .btn.primary:hover{background:#fff;border-color:#fff;color:#0A0A0B}
+  .partner .btn.ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}
+  .partner .btn.ghost:hover{background:rgba(255,255,255,.14)}
+  .partner .donate{display:inline-block;margin-top:22px;font-size:15px;color:#fff;font-weight:500}
+  .partner .proof{display:grid;gap:12px;position:relative;z-index:1}
+  .partner .proof div{background:rgba(0,0,0,.16);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:18px 22px}
+  .partner .proof b{display:block;font-family:var(--head);font-weight:700;font-size:36px;letter-spacing:-.03em;line-height:1}
+  .partner .proof small{font-size:14px;opacity:.9}
+  @media (max-width:900px){.partner .shell{grid-template-columns:1fr}}
+</style>
+<section class="partner" id="partner" style="padding-top:0">
+  <div class="wrap">
+    <div class="shell reveal">
+      <div style="position:relative;z-index:1">
+        <div class="eyebrow"><i></i>Partner with me</div>
+        <h2>Put your brand on the road to Comrades</h2>
+        <p>I'm documenting all 35 weeks of training for the 100th Comrades Marathon, session by session. Partner with me and your product becomes part of that story, from today's runs all the way to the finish line in South Africa.</p>
+        <div class="btns">
+          <a href="mailto:dansomade@gmail.com?subject=Partnership%20enquiry%3A%20road%20to%20Comrades%202027&body=Hi%20Daniel%2C%0A%0AI%27m%20%5Bname%5D%20from%20%5Bbrand%5D.%20We%27d%20like%20to%20talk%20about%20partnering%20with%20you%20on%20the%20road%20to%20Comrades%202027.%0A%0AWhat%20we%20have%20in%20mind%3A%0A%0ABest%20way%20to%20reach%20me%3A%0A" class="btn primary" data-goatcounter-click="partner-email">Partner with me →</a>
+          <a href="mailto:dansomade@gmail.com?subject=Media%20kit%20request" class="btn ghost" data-goatcounter-click="media-kit">Get the media kit</a>
+        </div>
+        <a class="donate" href="https://www.oncrowdr.com/explore/c/help-me-take-on-the-comrades-marathon-100th-edition-south-africa-2027" target="_blank" rel="noopener" data-goatcounter-click="donate-partner-section">Not a brand? Support my Comrades run on Crowdr →</a>
+      </div>
+      <div class="proof">
+        <div><b>1M+</b><small>views every month across platforms</small></div>
+        <div><b>571K</b><small>views on my biggest post</small></div>
+        <div><b>17</b><small>brands I've worked with</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
   .gallery{columns:4 240px;column-gap:16px}
   .g-item{break-inside:avoid;margin:0 0 16px;position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
   .g-item button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
@@ -802,8 +845,8 @@
       <h2>Let's go the distance</h2>
       <p>For brand partnerships, race campaigns, community runs or engineering and project work, send me a message. Let's make something people actually want to watch.</p>
       <div class="btns">
-        <a href="mailto:dansomade@gmail.com" class="btn orange">dansomade@gmail.com</a>
-        <a href="https://www.oncrowdr.com/explore/c/help-me-take-on-the-comrades-marathon-100th-edition-south-africa-2027" class="btn" target="_blank" rel="noopener">Support my Comrades run</a>
+        <a href="mailto:dansomade@gmail.com" class="btn orange" data-goatcounter-click="contact-email">dansomade@gmail.com</a>
+        <a href="https://www.oncrowdr.com/explore/c/help-me-take-on-the-comrades-marathon-100th-edition-south-africa-2027" class="btn" target="_blank" rel="noopener" data-goatcounter-click="donate-contact">Support my Comrades run</a>
       </div>
       <div class="socials">
       <a href="https://www.instagram.com/danielsomade" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 100 9.8 4.9 4.9 0 000-9.8zm0 8.1a3.2 3.2 0 110-6.4 3.2 3.2 0 010 6.4zm5.1-9.4a1.1 1.1 0 100 2.3 1.1 1.1 0 000-2.3z"/></svg></a>
